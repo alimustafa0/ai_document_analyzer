@@ -1,0 +1,37 @@
+# Ignore Python virtual environments
+venv/
+.venv/
+env/
+
+# Ignore Python cache directories
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore editor/IDE specific files
+.vscode/
+.idea/
+
+# Ignore Git-related files
+.git/
+.gitignore
+
+# Ignore local environment variables file
+.env
+
+# Ignore data directories that might contain large or temporary files
+# If you plan to persist data, you'd use Docker volumes, not copy these into the image.
+data/input_docs/
+data/output_results/
+data/logs/
+
+# Ignore test results or reports
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Ignore any specific large files or directories not needed in the image
+# For example, if you have large model files that you want to download at runtime
+# or mount via a volume, you would list them here.
+# models/ # Uncomment if you manage models separately
